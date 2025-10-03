@@ -1,0 +1,5 @@
+nombre = input('¿Cúal es tu nombre: ')
+print('Hola ', nombre)
+stredad = input('¿Cuantos años tienes? ')
+edad = int(stredad)
+print('Tienes ', edad,' años')
